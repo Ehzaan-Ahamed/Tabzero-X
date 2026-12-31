@@ -1,0 +1,12 @@
+FastAPI Security & OAuth2 Docs | https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/?utm_source=slack&ref_src=chat
+FastAPI Security Docs (Duplicate) | https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/#notes
+PostgreSQL 16 Full-Text Search | https://www.postgresql.org/docs/16/textsearch.html?fbclid=demo123
+React 18+ Scaling with Reducer & Context | https://react.dev/learn/scaling-up-with-reducer-and-context
+OWASP Password Storage Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+GitHub — FastAPI Repository | https://github.com/fastapi/fastapi
+MDN — HTTP Security Headers | https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers
+Stack Overflow — PostgreSQL GIN Index Tuning | https://stackoverflow.com/questions/42100/gin-index-tuning
+TypeScript Handbook — Narrowing | https://www.typescriptlang.org/docs/handbook/2/narrowing.html
+Vite Documentation — Build Options | https://vite.dev/config/build-options.html?utm_medium=newsletter
+Docker Compose Specification | https://docs.docker.com/compose/compose-file/
+SQLAlchemy 2.0 ORM Quick Start | https://docs.sqlalchemy.org/en/20/orm/quickstart.html

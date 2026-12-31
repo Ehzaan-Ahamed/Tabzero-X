@@ -1,0 +1,78 @@
+{
+  "dataset": "TABZERO X Sample Engineering Workspace",
+  "description": "Explicitly curated deterministic sample dataset for exploring TABZERO X workflows (no AI/ML).",
+  "collections": [
+    { "name": "Engineering Reference", "color": "cobalt", "is_pinned": true },
+    { "name": "PostgreSQL Internals", "parent": "Engineering Reference", "color": "slate" },
+    { "name": "Security & Compliance", "color": "vermilion", "is_pinned": true }
+  ],
+  "resources": [
+    {
+      "title": "FastAPI Dependencies and Security Guide",
+      "url": "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/?utm_source=newsletter",
+      "type": "webpage",
+      "tags": ["fastapi", "security", "docs"],
+      "reading_status": "completed",
+      "reading_time_minutes": 18
+    },
+    {
+      "title": "PostgreSQL 16 Full-Text Search & Indexes",
+      "url": "https://www.postgresql.org/docs/16/textsearch.html",
+      "type": "webpage",
+      "tags": ["postgresql", "docs", "architecture"],
+      "reading_status": "in_progress",
+      "reading_progress_pct": 60,
+      "reading_time_minutes": 24
+    },
+    {
+      "title": "React 18+ Hooks & State Architecture",
+      "url": "https://react.dev/learn/scaling-up-with-reducer-and-context",
+      "type": "bookmark",
+      "tags": ["react", "architecture", "docs"],
+      "reading_status": "unread"
+    },
+    {
+      "title": "OWASP Password Storage Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+      "type": "webpage",
+      "tags": ["security", "reference"],
+      "reading_status": "completed",
+      "reading_time_minutes": 12
+    },
+    {
+      "title": "Multi-Tenant Isolation Checklist (Internal Note)",
+      "url": "",
+      "type": "note",
+      "tags": ["architecture", "security"],
+      "reading_status": "completed",
+      "reading_time_minutes": 5
+    }
+  ],
+  "browser_tabs_sample_count": 6,
+  "intentional_duplicates": 1,
+  "saved_sessions": [
+    {
+      "name": "Release 1.0 API Sprint",
+      "category": "Engineering",
+      "windows": 2,
+      "tabs": 4
+    }
+  ],
+  "research_projects": [
+    {
+      "name": "Backend Auth & Search Architecture",
+      "status": "active",
+      "folders": ["Authentication & RBAC", "Search & Indexing"],
+      "sources": 3,
+      "notes": 1
+    }
+  ],
+  "automation_rules": [
+    {
+      "name": "Auto-tag GitHub engineering links",
+      "trigger_event": "resource.created",
+      "condition": "domain equals github.com",
+      "actions": ["add_tag: reference", "add_to_collection: Engineering Reference"]
+    }
+  ]
+}

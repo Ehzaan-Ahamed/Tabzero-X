@@ -1,0 +1,41 @@
+# TABZERO X
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/.venv/
+backend/venv/
+*.db
+*.sqlite
+*.sqlite3
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend / Extension
+node_modules/
+frontend/dist/
+extension/dist/
+*.local
+.vite/
+playwright-report/
+test-results/
+
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build metadata & local-only Chrome extension
+*.tsbuildinfo
+extension/

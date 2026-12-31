@@ -1,0 +1,214 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================================
+   TABZERO X — EDITORIAL MINERAL DESIGN SYSTEM
+   Warm architectural stone canvas, deep jewel-tone print inks, crisp 1px
+   tonal hairlines, natural ambient depth.
+   Fonts: Source Serif 4 + Instrument Sans + IBM Plex Mono.
+   Zero AI glow orbs. Zero sterile white wash. Zero cartoon borders/shadows.
+   ============================================================================ */
+
+:root,
+[data-theme='mineral'],
+[data-theme='colorblock'],
+[data-theme='studio'],
+[data-theme='daylight'] {
+  color-scheme: light;
+  --bg-canvas: #e8e3db;        /* Warm architectural travertine stone */
+  --bg-surface: #f7f4ee;       /* Soft cream rag paper */
+  --bg-elevated: #fcfaf6;      /* Pressed warm alabaster */
+  --bg-recessed: #dfd8cd;      /* Muted sand inset */
+  --bg-hover: #d8d0c3;         /* Subtle stone hover */
+  --bg-dock: rgba(24, 34, 33, 0.94); /* Deep pine-slate executive dock */
+
+  --border-subtle: rgba(24, 28, 32, 0.10);
+  --border-strong: rgba(24, 28, 32, 0.20);
+
+  --ink-primary: #1a1d1f;      /* Deep charcoal ink */
+  --ink-secondary: #43494d;    /* Graphite slate */
+  --ink-muted: #666c70;        /* Balanced mineral gray */
+
+  /* Signature Refined Jewel Accent: Burnt Terracotta Sienna */
+  --accent: #b84a27;
+  --accent-hover: #9e3d1e;
+  --accent-ink: #fcfaf6;
+  --accent-tint: rgba(184, 74, 39, 0.11);
+
+  /* Muted Mineral Surface Tints (adult, calm, colorful — never pastel candy) */
+  --swatch-apricot: #efe3db;
+  --swatch-butter: #ece5d5;
+  --swatch-mint: #dde8e3;
+  --swatch-sky: #dfe6ee;
+  --swatch-berry: #eae0e3;
+  --swatch-teal: #dbe6e7;
+
+  /* Semantic Inks */
+  --status-ok: #1b6b53;
+  --status-ok-tint: rgba(27, 107, 83, 0.11);
+  --status-warn: #a66a16;
+  --status-warn-tint: rgba(166, 106, 22, 0.12);
+  --status-err: #a9322c;
+  --status-err-tint: rgba(169, 50, 44, 0.11);
+  --status-muted: #4c565c;
+  --status-muted-tint: rgba(76, 86, 92, 0.10);
+
+  --shadow-card: 0 1px 2px rgba(20, 24, 28, 0.05), 0 8px 22px -12px rgba(20, 24, 28, 0.12);
+  --shadow-dock: 0 18px 36px -14px rgba(15, 22, 22, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+[data-theme='slate'],
+[data-theme='espresso'],
+[data-theme='obsidian'] {
+  color-scheme: dark;
+  --bg-canvas: #161b1c;        /* Deep mineral pine-charcoal */
+  --bg-surface: #1e2527;       /* Warm slate surface */
+  --bg-elevated: #262e31;      /* Raised mineral card */
+  --bg-recessed: #121617;      /* Recessed channel */
+  --bg-hover: #2d3639;
+  --bg-dock: rgba(16, 21, 22, 0.94);
+
+  --border-subtle: rgba(242, 238, 230, 0.09);
+  --border-strong: rgba(242, 238, 230, 0.18);
+
+  --ink-primary: #f2eee6;
+  --ink-secondary: #c1bdb4;
+  --ink-muted: #8c8a82;
+
+  --accent: #d96b47;
+  --accent-hover: #e47d5b;
+  --accent-ink: #161b1c;
+  --accent-tint: rgba(217, 107, 71, 0.16);
+
+  --swatch-apricot: #2b2421;
+  --swatch-butter: #2b271e;
+  --swatch-mint: #1d2b26;
+  --swatch-sky: #1e2730;
+  --swatch-berry: #2c2126;
+  --swatch-teal: #1c292b;
+
+  --status-ok: #5ab896;
+  --status-ok-tint: rgba(90, 184, 150, 0.14);
+  --status-warn: #dfa84f;
+  --status-warn-tint: rgba(223, 168, 79, 0.14);
+  --status-err: #e06c66;
+  --status-err-tint: rgba(224, 108, 102, 0.14);
+  --status-muted: #9ba3a6;
+  --status-muted-tint: rgba(155, 163, 166, 0.13);
+
+  --shadow-card: 0 1px 0 0 rgba(255, 255, 255, 0.04) inset, 0 14px 30px -16px rgba(0, 0, 0, 0.55);
+  --shadow-dock: 0 20px 44px -16px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(255, 255, 255, 0.1);
+}
+
+@layer base {
+  html {
+    font-family: 'Instrument Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    overflow-x: hidden;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle architectural linen wash — calm, flat, executive */
+.studio-backdrop {
+  background-color: var(--bg-canvas);
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.16) 0%, transparent 240px);
+}
+
+[data-theme='slate'] .studio-backdrop {
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.03) 0%, transparent 220px);
+}
+
+.blueprint-grid {
+  background-color: var(--bg-canvas);
+  background-image:
+    linear-gradient(to right, var(--border-subtle) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border-subtle) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.surface-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+}
+
+.surface-card-soft {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.dock-glass {
+  background: var(--bg-dock);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: var(--shadow-dock);
+}
+
+.accent-button {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 2px 8px -2px rgba(184, 74, 39, 0.35);
+  font-weight: 600;
+}
+.accent-button:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+.accent-button:active:not(:disabled) {
+  transform: translateY(0.5px);
+}
+
+/* Mineral Surface Swatches */
+.swatch-apricot { background-color: var(--swatch-apricot); }
+.swatch-butter { background-color: var(--swatch-butter); }
+.swatch-mint { background-color: var(--swatch-mint); }
+.swatch-sky { background-color: var(--swatch-sky); }
+.swatch-berry { background-color: var(--swatch-berry); }
+.swatch-teal { background-color: var(--swatch-teal); }
+
+@keyframes route-bar-sweep {
+  0% { transform: translateX(-100%); opacity: 1; }
+  72% { transform: translateX(0%); opacity: 1; }
+  100% { transform: translateX(100%); opacity: 0; }
+}
+
+.route-sweep {
+  animation: route-bar-sweep 0.45s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
